@@ -1,0 +1,20 @@
+{
+  "schema_family": "pft.proposed_task_spec",
+  "schema_version": "1.0",
+  "task_id": "task-002",
+  "title": "Signal Delivery Contract Synthesizer",
+  "summary": "Emit a new downstream delivery contract for signal-pipeline review packs with explicit verifier schema handoff.",
+  "domain_tags": ["signal"],
+  "capability_tags": ["delivery_contracts", "schema_handoff", "signal_comparison"],
+  "artifact_ids": ["artifact-signal-catalog", "artifact-preflight-engine"],
+  "artifact_requirements": {
+    "reuse_strategy": "extend_public_artifacts"
+  },
+  "documentation_expectations": {
+    "required_readme_sections": ["Overview", "Input Contract", "Output Contract", "CLI Usage", "Versioning Rules", "Verifier Handoff", "Non-Goals"]
+  },
+  "acceptance_criteria": [
+    {"criterion_id": "contract_json"},
+    {"criterion_id": "schemas"}
+  ]
+}

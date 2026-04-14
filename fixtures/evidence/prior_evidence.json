@@ -1,0 +1,14 @@
+{
+  "schema_family": "pft.delivery_contract_prior_evidence",
+  "schema_version": "1.0",
+  "novelty_evidence": [
+    {"evidence_id": "novelty-001", "evidence_kind": "novelty_evidence", "artifact_ids": ["artifact-preflight-engine"], "reason_code": "NOVELTY_REVIEW_AVAILABLE", "public_url": "https://example.org/evidence/novelty-001", "strength_score": 0.71}
+  ],
+  "reuse_evidence": [
+    {"evidence_id": "reuse-001", "evidence_kind": "reuse_evidence", "artifact_ids": ["artifact-validator-replay", "artifact-evidence-pack"], "reason_code": "PRIOR_REUSE_OBLIGATION_AVAILABLE", "public_url": "https://example.org/evidence/reuse-001", "strength_score": 0.79},
+    {"evidence_id": "reuse-002", "evidence_kind": "reuse_evidence", "artifact_ids": ["artifact-preflight-engine", "artifact-signal-catalog"], "reason_code": "REUSE_SURFACE_CONFIRMED", "public_url": "https://example.org/evidence/reuse-002", "strength_score": 0.68}
+  ],
+  "interoperability_evidence": [
+    {"evidence_id": "interop-001", "evidence_kind": "interoperability_evidence", "artifact_ids": ["artifact-interop-harness", "artifact-validator-replay"], "reason_code": "INTEROP_CONTRACT_AVAILABLE", "public_url": "https://example.org/evidence/interop-001", "strength_score": 0.74}
+  ]
+}

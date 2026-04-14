@@ -1,0 +1,21 @@
+{
+  "schema_family": "pft.proposed_task_spec",
+  "schema_version": "1.0",
+  "task_id": "task-001",
+  "title": "Validator Recovery Delivery Pack",
+  "summary": "Deliver a validator recovery repo with versioned public outputs, replay fixtures, and verifier handoff files built primarily from existing public replay artifacts.",
+  "domain_tags": ["validator"],
+  "capability_tags": ["incident_replay", "public_evidence", "delivery_contracts"],
+  "artifact_ids": ["artifact-validator-replay", "artifact-evidence-pack"],
+  "artifact_requirements": {
+    "reuse_strategy": "reuse_heavy"
+  },
+  "documentation_expectations": {
+    "required_readme_sections": ["Overview", "Input Contract", "Output Contract", "CLI Usage", "Versioning Rules", "Verifier Handoff", "Non-Goals"]
+  },
+  "acceptance_criteria": [
+    {"criterion_id": "contract_json"},
+    {"criterion_id": "fixtures"},
+    {"criterion_id": "schemas"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Proposed Task Spec",
+  "type": "object",
+  "required": [
+    "schema_family",
+    "schema_version",
+    "task_id",
+    "title",
+    "summary",
+    "domain_tags",
+    "capability_tags",
+    "artifact_ids"
+  ],
+  "properties": {
+    "schema_family": { "const": "pft.proposed_task_spec" },
+    "schema_version": { "type": "string" },
+    "task_id": { "type": "string" },
+    "title": { "type": "string" },
+    "summary": { "type": "string" },
+    "domain_tags": { "type": "array", "items": { "type": "string" } },
+    "capability_tags": { "type": "array", "items": { "type": "string" } },
+    "artifact_ids": { "type": "array", "items": { "type": "string" } }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema_family": "pft.delivery_contract_summary",
+  "schema_version": "1.0",
+  "generated_at": "2026-04-14T07:26:20+00:00",
+  "contract_count": 3,
+  "ranked_contracts": [
+    {
+      "task_id": "task-001",
+      "delivery_contract_version": "1.0.5",
+      "contract_profile": "reuse_heavy",
+      "reason_codes": [
+        "DELIVERY_CONTRACT_COMPILED",
+        "DELIVERY_CONTRACT_VERSION_BUMPED",
+        "HISTORICAL_ALIGNMENT_REVIEWED",
+        "INTEROP_EVIDENCE_ATTACHED",
+        "PUBLIC_ARTIFACT_EVIDENCE_INGESTED",
+        "REUSE_OBLIGATIONS_ATTACHED",
+        "VERIFIER_SCHEMA_SET_EMITTED"
+      ],
+      "required_output_count": 4,
+      "acceptance_check_count": 4,
+      "summary_rank": 1
+    },
+    {
+      "task_id": "task-002",
+      "delivery_contract_version": "1.0.5",
+      "contract_profile": "net_new",
+      "reason_codes": [
+        "DELIVERY_CONTRACT_COMPILED",
+        "DELIVERY_CONTRACT_VERSION_BUMPED",
+        "NET_NEW_DELIVERY_SURFACE",
+        "PUBLIC_ARTIFACT_EVIDENCE_INGESTED",
+        "VERIFIER_SCHEMA_SET_EMITTED",
+        "WEAK_EVIDENCE_REQUIREMENTS_HARDENED"
+      ],
+      "required_output_count": 3,
+      "acceptance_check_count": 3,
+      "summary_rank": 2
+    },
+    {
+      "task_id": "task-003",
+      "delivery_contract_version": "1.0.5",
+      "contract_profile": "net_new",
+      "reason_codes": [
+        "DELIVERY_CONTRACT_COMPILED",
+        "DELIVERY_CONTRACT_VERSION_BUMPED",
+        "INTEROP_EVIDENCE_ATTACHED",
+        "NET_NEW_DELIVERY_SURFACE",
+        "PUBLIC_ARTIFACT_EVIDENCE_INGESTED",
+        "VERIFIER_SCHEMA_SET_EMITTED"
+      ],
+      "required_output_count": 3,
+      "acceptance_check_count": 3,
+      "summary_rank": 3
+    }
+  ],
+  "profile_distribution": {
+    "reuse_heavy": 1,
+    "net_new": 2
+  }
+}

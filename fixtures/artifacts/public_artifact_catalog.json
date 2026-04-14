@@ -1,0 +1,12 @@
+{
+  "schema_family": "pft.public_artifact_catalog",
+  "schema_version": "1.0",
+  "artifacts": [
+    {"artifact_id": "artifact-validator-replay", "title": "Persistent Validator Incident Triage Service", "public_url": "https://github.com/hit0ri1/PFT---Persistent-Validator-Incident-Triage-Service"},
+    {"artifact_id": "artifact-validator-regression", "title": "Validator Upgrade Readiness Regression Tracker", "public_url": "https://github.com/hit0ri1/PFT---Validator-Upgrade-Readiness-Regression-Tracker"},
+    {"artifact_id": "artifact-signal-catalog", "title": "Reward Evidence Audit Replay Pack", "public_url": "https://github.com/hit0ri1/PFT---Reward-Evidence-Audit-Replay-Pack"},
+    {"artifact_id": "artifact-preflight-engine", "title": "Task Novelty and Reward-Band Preflight Engine", "public_url": "https://github.com/hit0ri1/PFT---Task-Novelty-and-Reward-Band-Preflight-Engine"},
+    {"artifact_id": "artifact-interop-harness", "title": "Public Artifact Interoperability Replay Harness", "public_url": "https://github.com/hit0ri1/PFT---Public-Artifact-Interoperability-Replay-Harness"},
+    {"artifact_id": "artifact-evidence-pack", "title": "Authorization-First Issuance Replay Pack", "public_url": "https://github.com/hit0ri1/PFT---Authorization-First-Issuance-Replay-Pack"}
+  ]
+}

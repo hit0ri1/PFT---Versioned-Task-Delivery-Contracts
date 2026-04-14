@@ -1,0 +1,13 @@
+{
+  "task_id": "task-001",
+  "delivery_contract_version": "1.0.5",
+  "matched_historical_task_ids": [
+    "hist-val-001",
+    "hist-val-002",
+    "hist-mag-002"
+  ],
+  "reason_codes": [
+    "HISTORICAL_ALIGNMENT_REVIEWED",
+    "REUSE_OBLIGATIONS_ATTACHED"
+  ]
+}

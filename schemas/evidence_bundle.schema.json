@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence Bundle Shape",
+  "type": "object",
+  "required": ["required_fields", "artifact_links", "log_fields"],
+  "properties": {
+    "required_fields": { "type": "array", "items": { "type": "string" } },
+    "artifact_links": { "type": "array", "items": { "type": "string" } },
+    "log_fields": { "type": "array", "items": { "type": "string" } }
+  }
+}

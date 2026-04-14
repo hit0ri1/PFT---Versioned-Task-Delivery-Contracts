@@ -1,0 +1,12 @@
+{
+  "schema_family": "pft.rewarded_task_record_bundle",
+  "schema_version": "1.0",
+  "tasks": [
+    {"task_id": "hist-val-001", "title": "Validator Incident Triage Replay Pack", "summary": "Replay validator incidents and emit public evidence.", "domain_tags": ["validator"], "capability_tags": ["incident_replay", "public_evidence"], "artifact_ids": ["artifact-validator-replay", "artifact-evidence-pack"], "public_url": "https://example.org/tasks/hist-val-001"},
+    {"task_id": "hist-val-002", "title": "Validator Upgrade Regression Tracker", "summary": "Track validator regressions with versioned public logs.", "domain_tags": ["validator"], "capability_tags": ["regression_tracking", "jsonl_logging"], "artifact_ids": ["artifact-validator-regression"], "public_url": "https://example.org/tasks/hist-val-002"},
+    {"task_id": "hist-sig-001", "title": "Signal Pipeline Drift Comparator", "summary": "Compare public signal snapshots and publish diff evidence.", "domain_tags": ["signal"], "capability_tags": ["signal_comparison", "snapshot_diff"], "artifact_ids": ["artifact-signal-catalog"], "public_url": "https://example.org/tasks/hist-sig-001"},
+    {"task_id": "hist-sig-002", "title": "Task Novelty Preflight Review", "summary": "Review task overlap and novelty before issuance.", "domain_tags": ["signal", "issuance"], "capability_tags": ["novelty_preflight", "overlap_review"], "artifact_ids": ["artifact-preflight-engine"], "public_url": "https://example.org/tasks/hist-sig-002"},
+    {"task_id": "hist-mag-001", "title": "Multi-Agent Interoperability Replay", "summary": "Verify agent artifacts compose through public contracts.", "domain_tags": ["multi_agent"], "capability_tags": ["interop_replay", "adapter_spec"], "artifact_ids": ["artifact-interop-harness"], "public_url": "https://example.org/tasks/hist-mag-001"},
+    {"task_id": "hist-mag-002", "title": "Cross-Domain Public Workflow Composition", "summary": "Compose validator, signal, and agent outputs into a public workflow.", "domain_tags": ["validator", "signal", "multi_agent"], "capability_tags": ["workflow_composition", "public_evidence"], "artifact_ids": ["artifact-interop-harness", "artifact-validator-replay", "artifact-signal-catalog"], "public_url": "https://example.org/tasks/hist-mag-002"}
+  ]
+}

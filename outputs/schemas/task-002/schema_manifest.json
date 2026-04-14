@@ -1,0 +1,11 @@
+{
+  "schema_family": "pft.delivery_contract_schema_manifest",
+  "schema_version": "1.0",
+  "task_id": "task-002",
+  "delivery_contract_version": "1.0.5",
+  "schema_files": [
+    "delivery_contract.schema.json",
+    "evidence_bundle.schema.json",
+    "acceptance_report.schema.json"
+  ]
+}

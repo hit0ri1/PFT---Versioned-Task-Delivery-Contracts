@@ -1,0 +1,205 @@
+{
+  "schema_family": "pft.delivery_contract",
+  "schema_version": "1.0",
+  "generated_at": "2026-04-14T07:26:20+00:00",
+  "toolkit_name": "pft-versioned-task-delivery-contracts",
+  "toolkit_version": "0.1.0",
+  "run_id": "demo-002",
+  "task_id": "task-002",
+  "task_title": "Signal Delivery Contract Synthesizer",
+  "delivery_contract_version": "1.0.5",
+  "contract_profile": "net_new",
+  "reason_codes": [
+    "DELIVERY_CONTRACT_COMPILED",
+    "DELIVERY_CONTRACT_VERSION_BUMPED",
+    "NET_NEW_DELIVERY_SURFACE",
+    "PUBLIC_ARTIFACT_EVIDENCE_INGESTED",
+    "VERIFIER_SCHEMA_SET_EMITTED",
+    "WEAK_EVIDENCE_REQUIREMENTS_HARDENED"
+  ],
+  "matched_historical_tasks": [
+    {
+      "task_id": "hist-sig-001",
+      "title": "Signal Pipeline Drift Comparator",
+      "similarity_score": 0.432,
+      "title_overlap": 0.091,
+      "domain_overlap": 1.0,
+      "artifact_overlap": 0.5,
+      "capability_overlap": 0.25,
+      "public_url": "https://example.org/tasks/hist-sig-001"
+    },
+    {
+      "task_id": "hist-sig-002",
+      "title": "Task Novelty Preflight Review",
+      "similarity_score": 0.242,
+      "title_overlap": 0.05,
+      "domain_overlap": 0.5,
+      "artifact_overlap": 0.5,
+      "capability_overlap": 0.0,
+      "public_url": "https://example.org/tasks/hist-sig-002"
+    },
+    {
+      "task_id": "hist-mag-002",
+      "title": "Cross-Domain Public Workflow Composition",
+      "similarity_score": 0.148,
+      "title_overlap": 0.042,
+      "domain_overlap": 0.333,
+      "artifact_overlap": 0.25,
+      "capability_overlap": 0.0,
+      "public_url": "https://example.org/tasks/hist-mag-002"
+    },
+    {
+      "task_id": "hist-val-001",
+      "title": "Validator Incident Triage Replay Pack",
+      "similarity_score": 0.016,
+      "title_overlap": 0.045,
+      "domain_overlap": 0.0,
+      "artifact_overlap": 0.0,
+      "capability_overlap": 0.0,
+      "public_url": "https://example.org/tasks/hist-val-001"
+    },
+    {
+      "task_id": "hist-val-002",
+      "title": "Validator Upgrade Regression Tracker",
+      "similarity_score": 0.0,
+      "title_overlap": 0.0,
+      "domain_overlap": 0.0,
+      "artifact_overlap": 0.0,
+      "capability_overlap": 0.0,
+      "public_url": "https://example.org/tasks/hist-val-002"
+    }
+  ],
+  "required_public_outputs": [
+    {
+      "output_id": "delivery_contract_json",
+      "path_hint": "outputs/task-002_delivery_contract.json"
+    },
+    {
+      "output_id": "schema_manifest_json",
+      "path_hint": "outputs/schemas/task-002/schema_manifest.json"
+    },
+    {
+      "output_id": "readme_report_md",
+      "path_hint": "reports/task-002_contract_report.md"
+    }
+  ],
+  "required_repo_structure": [
+    {
+      "path": "src/",
+      "required": true,
+      "purpose": "Python implementation package."
+    },
+    {
+      "path": "schemas/",
+      "required": true,
+      "purpose": "Verifier-ready JSON Schema files."
+    },
+    {
+      "path": "fixtures/",
+      "required": true,
+      "purpose": "Committed demo and verification fixtures."
+    },
+    {
+      "path": "outputs/",
+      "required": true,
+      "purpose": "Compiled delivery contracts and logs."
+    },
+    {
+      "path": "reports/",
+      "required": true,
+      "purpose": "Human-readable handoff summaries."
+    }
+  ],
+  "required_readme_sections": [
+    {
+      "section": "Overview",
+      "required": true
+    },
+    {
+      "section": "Input Contract",
+      "required": true
+    },
+    {
+      "section": "Output Contract",
+      "required": true
+    },
+    {
+      "section": "CLI Usage",
+      "required": true
+    },
+    {
+      "section": "Versioning Rules",
+      "required": true
+    },
+    {
+      "section": "Verifier Handoff",
+      "required": true
+    },
+    {
+      "section": "Non-Goals",
+      "required": true
+    }
+  ],
+  "missing_or_weak_sections": [
+    "Task spec acceptance criteria are thin; downstream verifier requirements were strengthened."
+  ],
+  "fixture_expectations": [
+    {
+      "fixture_kind": "positive_contract_input",
+      "minimum_count": 1
+    },
+    {
+      "fixture_kind": "positive_contract_output",
+      "minimum_count": 1
+    },
+    {
+      "fixture_kind": "negative_or_gap_case",
+      "minimum_count": 1
+    }
+  ],
+  "evidence_bundle_shape": {
+    "required_fields": [
+      "task_id",
+      "delivery_contract_version",
+      "required_public_outputs",
+      "acceptance_checks",
+      "artifact_links",
+      "schema_manifest"
+    ],
+    "artifact_links": [
+      "https://example.org/evidence/novelty-001",
+      "https://example.org/evidence/reuse-002",
+      "https://github.com/hit0ri1/PFT---Reward-Evidence-Audit-Replay-Pack",
+      "https://github.com/hit0ri1/PFT---Task-Novelty-and-Reward-Band-Preflight-Engine"
+    ],
+    "log_fields": [
+      "run_id",
+      "task_id",
+      "delivery_contract_version",
+      "reason_codes"
+    ]
+  },
+  "acceptance_checks": [
+    {
+      "check_id": "schema_presence",
+      "description": "Verifier-ready delivery-contract, evidence-bundle, and acceptance-report schemas are emitted."
+    },
+    {
+      "check_id": "repo_structure",
+      "description": "Repo contains required directories, README sections, fixtures, and outputs."
+    },
+    {
+      "check_id": "public_evidence_shape",
+      "description": "Evidence bundle can be verified without node access and includes artifact URLs."
+    }
+  ],
+  "verifier_handoff": {
+    "schema_directory": "outputs/schemas/task-002",
+    "required_schema_files": [
+      "delivery_contract.schema.json",
+      "evidence_bundle.schema.json",
+      "acceptance_report.schema.json"
+    ]
+  },
+  "decision_summary": "Compiled net_new delivery contract version 1.0.5. Closest historical task is hist-sig-001 at similarity 0.432."
+}

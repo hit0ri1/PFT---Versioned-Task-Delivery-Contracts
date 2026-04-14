@@ -1,0 +1,22 @@
+{
+  "schema_family": "pft.proposed_task_spec",
+  "schema_version": "1.0",
+  "task_id": "task-003",
+  "title": "Multi-Agent Coordination Contract Bundle",
+  "summary": "Compile a verifier-ready delivery contract for multi-agent coordination repos that consume public interop evidence and emit a strict repo layout.",
+  "domain_tags": ["multi_agent"],
+  "capability_tags": ["interop_replay", "delivery_contracts", "workflow_composition"],
+  "artifact_ids": ["artifact-interop-harness", "artifact-validator-replay"],
+  "artifact_requirements": {
+    "reuse_strategy": "extend_public_artifacts"
+  },
+  "documentation_expectations": {
+    "required_readme_sections": ["Overview", "Input Contract", "Output Contract", "CLI Usage", "Versioning Rules", "Verifier Handoff", "Non-Goals"]
+  },
+  "acceptance_criteria": [
+    {"criterion_id": "contract_json"},
+    {"criterion_id": "fixtures"},
+    {"criterion_id": "schemas"},
+    {"criterion_id": "verifier_handoff"}
+  ]
+}

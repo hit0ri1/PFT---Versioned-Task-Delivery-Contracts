@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Acceptance Report",
+  "type": "object",
+  "required": ["task_id", "delivery_contract_version", "checks"],
+  "properties": {
+    "task_id": { "type": "string" },
+    "delivery_contract_version": { "type": "string" },
+    "checks": { "type": "array", "items": { "type": "object" } }
+  }
+}

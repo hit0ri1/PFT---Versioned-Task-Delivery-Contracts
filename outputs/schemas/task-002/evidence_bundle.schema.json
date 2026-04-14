@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence Bundle task-002",
+  "type": "object",
+  "required": [
+    "task_id",
+    "delivery_contract_version",
+    "artifact_links",
+    "schema_manifest"
+  ],
+  "properties": {
+    "task_id": {
+      "type": "string"
+    },
+    "delivery_contract_version": {
+      "const": "1.0.5"
+    },
+    "artifact_links": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "schema_manifest": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
